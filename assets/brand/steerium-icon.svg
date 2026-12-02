@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Steerium">
+  <defs>
+    <linearGradient id="tile" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5BF0B4"/>
+      <stop offset="0.45" stop-color="#2ECC8F"/>
+      <stop offset="1" stop-color="#087A57"/>
+    </linearGradient>
+    <radialGradient id="sheen" cx="0.3" cy="0.05" r="0.7">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="512" height="512" rx="115" fill="url(#tile)"/>
+  <rect width="512" height="512" rx="115" fill="url(#sheen)"/>
+  <g fill="none" stroke="#fff" stroke-linecap="round">
+    <path d="M312.037,102.041 A163.84,163.84 0 1,1 199.963,102.041" stroke-width="42.477"/>
+    <path d="M205.204,264.957 L112.577,281.289 M306.796,264.957 L399.423,281.289 M256,307.579 L256,401.636" stroke-width="36.409"/>
+  </g>
+  <path d="M204.421,256 a51.579,51.579 0 1,0 103.159,0 a51.579,51.579 0 1,0 -103.159,0 z" fill="#fff"/>
+  <path d="M256,76.99 L256,107.33" fill="none" stroke="#D9FF3F" stroke-linecap="round" stroke-width="36.409"/>
+</svg>

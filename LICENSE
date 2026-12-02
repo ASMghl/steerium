@@ -1,0 +1,56 @@
+Steerium Source-Available Licence
+Copyright (c) 2026 Clandex Labs. All rights reserved.
+
+This is a source-available licence, not an open-source one. The source code is
+published so that it can be read, audited and learned from, and so that you can
+build it for your own use. Everything not expressly granted below is reserved.
+
+1. WHAT YOU MAY DO
+   You may, free of charge:
+   (a) view and read the source code;
+   (b) build the software from this source and run it for your own personal,
+       non-commercial use;
+   (c) modify your own copy for that same personal use; and
+   (d) submit changes back to the project as described in CONTRIBUTING.md.
+
+2. WHAT YOU MAY NOT DO
+   Without prior written permission from Clandex Labs, you may not:
+   (a) redistribute, publish, sublicense or sell the software or the source code,
+       in whole or in part, in original or modified form;
+   (b) offer the software, or a modified version of it, as a product or service;
+   (c) use the Steerium name, logo or brand assets to identify another product,
+       or in a way that suggests endorsement or affiliation; or
+   (d) remove or alter this licence or any copyright notice.
+
+3. CONTRIBUTIONS
+   By submitting a contribution (a pull request, patch or similar) you confirm that
+   you have the right to do so, and you grant Clandex Labs a perpetual, worldwide,
+   royalty-free, irrevocable licence to use, modify and distribute that
+   contribution as part of Steerium, under this or any other licence.
+
+4. THE INSTALLER AND BINARIES
+   Compiled releases of Steerium, including the Windows installer and the Android
+   application package, are governed by the End User Licence Agreement in
+   installer/EULA.txt.
+
+5. THIRD-PARTY COMPONENTS
+   Steerium uses and installs third-party software (for example ViGEmBus, the
+   Nefarius.ViGEm.Client library, vJoy and Android platform-tools). Each remains
+   the property of its authors and is licensed under its own terms; see
+   installer/THIRD-PARTY-NOTICES.txt. This licence does not apply to them.
+
+6. NO WARRANTY
+   THE SOFTWARE AND SOURCE CODE ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+   EXPRESS OR IMPLIED, INCLUDING THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+   PARTICULAR PURPOSE AND NON-INFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR
+   COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING
+   FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR ITS USE. Steerium installs a
+   kernel-mode driver and can make a game see controller input you did not
+   intend; use it at your own risk.
+
+7. TERMINATION
+   This licence ends automatically if you breach it. On termination you must stop
+   using the software and delete all copies of the source code.
+
+For permission to do anything not listed above, contact Clandex Labs through the
+project's GitHub repository.

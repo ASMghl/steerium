@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Android 12+ replacement for android:allowBackup.
+
+    Everything is excluded from both cloud backup and device-to-device transfer,
+    deliberately. The Privacy Policy states that app settings stay on the user's
+    own device and that nothing is transmitted off it; letting Android quietly
+    sync SharedPreferences to a Google account would contradict that, and a
+    privacy policy that does not match actual behaviour is exactly the mismatch
+    that gets an app pulled from a store.
+
+    Nothing here is precious anyway - it is a steering range, a theme choice and
+    a button layout, all re-selectable in seconds.
+-->
+<data-extraction-rules>
+    <cloud-backup>
+        <exclude domain="root" />
+        <exclude domain="file" />
+        <exclude domain="database" />
+        <exclude domain="sharedpref" />
+        <exclude domain="external" />
+    </cloud-backup>
+
+    <device-transfer>
+        <exclude domain="root" />
+        <exclude domain="file" />
+        <exclude domain="database" />
+        <exclude domain="sharedpref" />
+        <exclude domain="external" />
+    </device-transfer>
+</data-extraction-rules>

@@ -1,0 +1,60 @@
+# ---------------------------------------------------------------- .NET
+bin/
+obj/
+*.user
+*.suo
+TestResults/
+
+# ---------------------------------------------------------------- Rust (web/playground)
+target/
+Cargo.lock.bak
+
+# ---------------------------------------------------------------- Android / Gradle
+.gradle/
+android/local.properties
+android/build/
+android/app/build/
+android/.kotlin/
+*.apk
+*.aab
+
+# ---------------------------------------------------------------- Release signing
+# NEVER commit these. A leaked signing key cannot be rotated after publication;
+# see docs/RELEASING.md.
+android/keystore.properties
+*.jks
+*.keystore
+*.pfx
+*.pem
+
+# ---------------------------------------------------------------- Build output
+dist/
+
+# Third-party installers are fetched (or dropped in by hand) at build time, not
+# stored in git - see installer/vendor/README.md. The two small .reg files that
+# ship with vJoy's own FFB helper are kept.
+installer/vendor/*.exe
+
+# ---------------------------------------------------------------- Runtime state
+# config.json is written on first run (and by the installer); only the
+# example is tracked.
+pc/**/config.json
+ui.json
+profiles.json
+*.log
+
+# ---------------------------------------------------------------- Tooling / IDE / OS
+.idea/
+.vs/
+.vscode/
+.claude/
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Stray screenshots and scratch files dropped into the project root
+/Screenshot*.png
+/*.tmp
+node_modules/
+
+web/playground/steerium_core.wasm

@@ -1,0 +1,65 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+    <RootNamespace>SteeriumUI</RootNamespace>
+    <!--
+      Not "Steerium": the engine project already claims that assembly name, and it
+      gets copied into this project's output as a reference. The shipped shortcut
+      is what the user actually sees, so the file name here costs nothing.
+    -->
+    <AssemblyName>SteeriumUI</AssemblyName>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+    <Platforms>x64</Platforms>
+    <PlatformTarget>x64</PlatformTarget>
+    <!--
+      NOT InvariantGlobalization: WPF's font layer constructs a CultureInfo for
+      "en" while resolving typography, which throws in invariant mode and takes
+      the process down mid-render, the moment any text lays out.
+    -->
+
+    <!--
+      Shown by Windows in the file's Details tab, on the UAC prompt and in Task
+      Manager. Left blank, Windows falls back to the file name and an empty
+      publisher, which is exactly what an unsigned hobby build looks like.
+    -->
+    <AssemblyVersion>1.0.0.0</AssemblyVersion>
+    <FileVersion>1.0.0.0</FileVersion>
+    <Version>1.0.0</Version>
+    <Product>Steerium</Product>
+    <Company>Clandex Labs</Company>
+    <Authors>Clandex Labs</Authors>
+    <Copyright>Copyright (C) 2026 Clandex Labs</Copyright>
+    <AssemblyTitle>Steerium</AssemblyTitle>
+    <Description>Turns an Android phone into a steering controller for Windows games.</Description>
+    <IncludeNativeLibrariesForSelfExtract>true</IncludeNativeLibrariesForSelfExtract>
+    <ApplicationIcon>..\..\assets\Steerium.ico</ApplicationIcon>
+  </PropertyGroup>
+
+  <!--
+    WinForms is on purely for NotifyIcon: WPF has never shipped a tray icon of its
+    own, and pulling in a whole third-party package for one class is worse than
+    enabling an assembly that is already part of the desktop runtime.
+  -->
+
+  <ItemGroup>
+    <!--
+      UseWindowsForms adds System.Windows.Forms and System.Drawing as global
+      usings, which then collide with WPF's own Application, Brush, Point and
+      friends in every file. WinForms is here for one class (NotifyIcon), so the
+      global usings are dropped and the tray code names it explicitly instead.
+    -->
+    <Using Remove="System.Windows.Forms" />
+    <Using Remove="System.Drawing" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Steerium\Steerium.csproj" />
+  </ItemGroup>
+
+</Project>

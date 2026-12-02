@@ -1,0 +1,237 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Steerium, landscape.
+
+      row 1  status bar     ~14% - wordmark, telemetry readout, settings, power
+      row 2  control deck   ~86% - ControlPadView paints its own surface
+
+    Vertical space is the scarce resource in landscape, so the header is a single
+    row and everything else goes to the deck.
+-->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FF08090C">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:id="@+id/statusBar"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="14"
+            android:background="@drawable/bg_status_bar"
+            android:gravity="center_vertical"
+            android:minHeight="50dp"
+            android:orientation="horizontal"
+            android:paddingStart="14dp"
+            android:paddingEnd="14dp"
+            android:paddingTop="7dp"
+            android:paddingBottom="7dp">
+
+            <ImageView
+                android:id="@+id/wordmarkIcon"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:contentDescription="@string/app_name"
+                android:src="@drawable/ic_wordmark" />
+
+            <TextView
+                android:id="@+id/wordmarkText"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="9dp"
+                android:letterSpacing="0.09"
+                android:text="@string/app_name"
+                android:textColor="#FFF2F5F9"
+                android:textSize="15sp"
+                android:textStyle="bold" />
+
+            <!-- Connection readout. Backgrounds and colours here are placeholders
+                 for the designer preview only - MainActivity.applyTheme paints the
+                 real ones, since they have to follow the in-app theme choice. -->
+            <LinearLayout
+                android:id="@+id/readout"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_marginStart="16dp"
+                android:layout_marginEnd="12dp"
+                android:layout_weight="1"
+                android:background="@drawable/bg_readout"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingStart="14dp"
+                android:paddingEnd="14dp">
+
+                <TextView
+                    android:id="@+id/status"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="monospace"
+                    android:letterSpacing="0.14"
+                    android:minWidth="92dp"
+                    android:text="@string/stopped"
+                    android:textColor="#FF6E7787"
+                    android:textSize="13sp"
+                    android:textStyle="bold" />
+
+                <!-- Plain language now, not the old counter dump, so it reads as
+                     part of the product rather than a debug console. -->
+                <TextView
+                    android:id="@+id/detail"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="14dp"
+                    android:layout_weight="1"
+                    android:ellipsize="end"
+                    android:maxLines="1"
+                    android:textColor="#FF6E7787"
+                    android:textSize="12sp" />
+            </LinearLayout>
+
+            <!-- Recentring is a setup action, so it lives up here rather than
+                 taking prime space on the deck where the horn now sits. -->
+            <ImageView
+                android:id="@+id/recentreButton"
+                android:layout_width="38dp"
+                android:layout_height="38dp"
+                android:background="@drawable/bg_power_circle"
+                android:contentDescription="@string/recenter"
+                android:padding="8dp"
+                android:src="@drawable/ic_recentre" />
+
+            <ImageView
+                android:id="@+id/settingsButton"
+                android:layout_width="38dp"
+                android:layout_height="38dp"
+                android:layout_marginStart="9dp"
+                android:background="@drawable/bg_gear_button"
+                android:contentDescription="@string/settings"
+                android:padding="9dp"
+                android:src="@drawable/ic_gear" />
+
+            <Button
+                android:id="@+id/toggle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="10dp"
+                android:background="@drawable/bg_pill_green"
+                android:letterSpacing="0.02"
+                android:minWidth="0dp"
+                android:paddingStart="20dp"
+                android:paddingEnd="20dp"
+                android:text="@string/start"
+                android:textAllCaps="false"
+                android:textColor="#FF2ECC8F"
+                android:textSize="14sp" />
+        </LinearLayout>
+
+        <com.clandex.steerium.ControlPadView
+            android:id="@+id/pad"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="86" />
+    </LinearLayout>
+
+    <!--
+        Layout editor bar. Overlays the status row rather than pushing the deck
+        down, so controls stay exactly where they will be when editing ends -
+        arranging a deck that then shifts underneath you would be useless.
+    -->
+    <LinearLayout
+        android:id="@+id/editBar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:minHeight="50dp"
+        android:orientation="horizontal"
+        android:paddingStart="14dp"
+        android:paddingEnd="14dp"
+        android:visibility="gone">
+
+        <TextView
+            android:id="@+id/editHint"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:maxLines="2"
+            android:text="@string/edit_hint"
+            android:textSize="12sp" />
+
+        <Button
+            android:id="@+id/editReset"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:minWidth="0dp"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:text="@string/edit_reset"
+            android:textAllCaps="false"
+            android:textSize="13sp" />
+
+        <Button
+            android:id="@+id/editDone"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:minWidth="0dp"
+            android:paddingStart="20dp"
+            android:paddingEnd="20dp"
+            android:text="@string/edit_done"
+            android:textAllCaps="false"
+            android:textSize="13sp" />
+    </LinearLayout>
+
+    <include layout="@layout/view_settings" />
+
+    <!--
+        Startup screen, as an overlay rather than its own Activity: this one is
+        pinned to landscape and fullscreen, and a second Activity would have to
+        repeat all of that and then hand off between two windows. A view that
+        fades out is the same picture with none of that.
+    -->
+    <FrameLayout
+        android:id="@+id/splash"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:clickable="true"
+        android:focusable="true">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:gravity="center_horizontal"
+            android:orientation="vertical">
+
+            <ImageView
+                android:id="@+id/splashIcon"
+                android:layout_width="64dp"
+                android:layout_height="64dp"
+                android:contentDescription="@string/app_name"
+                android:src="@drawable/ic_wordmark" />
+
+            <TextView
+                android:id="@+id/splashTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:letterSpacing="0.18"
+                android:text="@string/app_name"
+                android:textSize="24sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/splashTagline"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:text="@string/splash_tagline"
+                android:textSize="12sp" />
+        </LinearLayout>
+    </FrameLayout>
+</FrameLayout>

@@ -1,0 +1,80 @@
+<!--
+    Light theme tokens.
+
+    Not the dark palette inverted - that reliably looks washed out. The surfaces
+    are cool mint-tinted whites with real (small) steps between them, so cards read
+    as raised without needing heavy borders; the accent is the same seagreen family
+    pushed a little more saturated, with a darker "AccentText" for the places it has
+    to hold contrast as text on white; and the hairlines are darker than the
+    surfaces instead of lighter. Volt, which has no contrast on white, only ever
+    appears as a fill (the logo marker, the live highlight).
+
+    Key names must match Dark.xaml exactly; see the note there.
+-->
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <!-- Surfaces, lightest to darkest (the roles invert, the names do not) -->
+    <Color x:Key="BackdropColor">#FFEDF5F1</Color>
+    <SolidColorBrush x:Key="Backdrop" Color="#FFEDF5F1" />
+    <SolidColorBrush x:Key="BackdropTop" Color="#FFF8FCFA" />
+    <SolidColorBrush x:Key="Surface" Color="#FFFFFFFF" />
+    <SolidColorBrush x:Key="SurfaceRaised" Color="#FFF1F7F4" />
+    <SolidColorBrush x:Key="SurfaceHover" Color="#FFE2EEE8" />
+    <SolidColorBrush x:Key="Hairline" Color="#FFD3E2DA" />
+    <SolidColorBrush x:Key="HairlineStrong" Color="#FFB9CEC3" />
+    <SolidColorBrush x:Key="Track" Color="#FFDDEAE3" />
+
+    <!-- Type -->
+    <SolidColorBrush x:Key="Text" Color="#FF0B1A14" />
+    <SolidColorBrush x:Key="TextMuted" Color="#FF475A50" />
+    <SolidColorBrush x:Key="TextFaint" Color="#FF5F7268" />
+
+    <!-- Brand -->
+    <SolidColorBrush x:Key="Accent" Color="#FF0FB06F" />
+    <Color x:Key="AccentColor">#FF0FB06F</Color>
+    <SolidColorBrush x:Key="AccentBright" Color="#FF3DDC9F" />
+    <SolidColorBrush x:Key="AccentDeep" Color="#FF087A57" />
+    <SolidColorBrush x:Key="AccentSoft" Color="#1A0FB06F" />
+    <SolidColorBrush x:Key="AccentLine" Color="#660FB06F" />
+    <SolidColorBrush x:Key="AccentText" Color="#FF087A57" />
+    <SolidColorBrush x:Key="OnAccent" Color="#FF03140D" />
+    <SolidColorBrush x:Key="Volt" Color="#FFC4EC00" />
+    <SolidColorBrush x:Key="Violet" Color="#FF5B49E0" />
+
+    <LinearGradientBrush x:Key="AccentGradient" StartPoint="0,0" EndPoint="1,1">
+        <GradientStop Color="#FF3DDC9F" Offset="0" />
+        <GradientStop Color="#FF0FB06F" Offset="0.5" />
+        <GradientStop Color="#FF087A57" Offset="1" />
+    </LinearGradientBrush>
+
+    <RadialGradientBrush x:Key="GlowGreen" Center="0.5,0.5" GradientOrigin="0.5,0.5" RadiusX="0.5" RadiusY="0.5">
+        <GradientStop Color="#380FB06F" Offset="0" />
+        <GradientStop Color="#000FB06F" Offset="1" />
+    </RadialGradientBrush>
+    <RadialGradientBrush x:Key="GlowViolet" Center="0.5,0.5" GradientOrigin="0.5,0.5" RadiusX="0.5" RadiusY="0.5">
+        <GradientStop Color="#245B49E0" Offset="0" />
+        <GradientStop Color="#005B49E0" Offset="1" />
+    </RadialGradientBrush>
+
+
+    <!-- A card's edge: a touch lighter along the top, so cards read as raised without a shadow. -->
+    <LinearGradientBrush x:Key="CardEdge" StartPoint="0,0" EndPoint="0,1">
+        <GradientStop Color="#FFB9CEC3" Offset="0" />
+        <GradientStop Color="#FFD3E2DA" Offset="1" />
+    </LinearGradientBrush>
+
+    <!-- Controls, darkened to hold contrast on white -->
+    <SolidColorBrush x:Key="Throttle" Color="#FF0FB06F" />
+    <SolidColorBrush x:Key="Brake" Color="#FFE03048" />
+    <SolidColorBrush x:Key="Handbrake" Color="#FFD96A15" />
+    <SolidColorBrush x:Key="CruiseOn" Color="#FFE01B2E" />
+    <SolidColorBrush x:Key="CruiseOff" Color="#FF1E72D6" />
+    <SolidColorBrush x:Key="Warn" Color="#FFB07800" />
+
+    <!-- The wheel -->
+    <SolidColorBrush x:Key="WheelRim" Color="#FFCADBD2" />
+    <SolidColorBrush x:Key="WheelSpoke" Color="#FFDCE9E2" />
+    <SolidColorBrush x:Key="WheelMark" Color="#FF0FB06F" />
+
+</ResourceDictionary>

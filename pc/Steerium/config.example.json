@@ -1,0 +1,16 @@
+{
+  "port": 5005,
+  "phonePort": 5005,
+  "autoAdbForward": true,
+  "adbPath": "",
+  "output": "vigem",
+  "steeringAxis": "gravityRoll",
+  "invert": true,
+  "rangeDegrees": 900,
+  "deadzoneDegrees": 0.0,
+  "steeringCurve": 1.0,
+  "smoothing": 0.35,
+  "autoRecenter": true,
+  "signalTimeoutMs": 400,
+  "recenterHotkey": "Ctrl+Alt+R"
+}

@@ -1,0 +1,178 @@
+THIRD-PARTY NOTICES
+
+Steerium for Windows — published by Clandex Labs
+Version 1.0.0
+
+
+Steerium incorporates, bundles, or installs the third-party components listed
+below. Each remains the property of its respective authors and is provided under
+its own licence. Those licences govern those components, not the Steerium End
+User Licence Agreement.
+
+Where a licence requires it, the full licence text is reproduced here. Where a
+component ships its own licence file, that file is installed alongside it and is
+the authoritative copy.
+
+Nothing here is an endorsement by, or an affiliation with, any of these authors.
+
+
+================================================================================
+1. ViGEmBus — Virtual Gamepad Emulation Bus Driver
+================================================================================
+Copyright (c) Nefarius Software Solutions e.U. and contributors
+Homepage: https://github.com/nefarius/ViGEmBus
+Licence:  BSD 3-Clause "New" or "Revised" Licence
+Bundled:  installer offers to install it; kernel-mode driver
+
+    Redistribution and use in source and binary forms, with or without
+    modification, are permitted provided that the following conditions are met:
+
+    1. Redistributions of source code must retain the above copyright notice,
+       this list of conditions and the following disclaimer.
+
+    2. Redistributions in binary form must reproduce the above copyright notice,
+       this list of conditions and the following disclaimer in the documentation
+       and/or other materials provided with the distribution.
+
+    3. Neither the name of the copyright holder nor the names of its
+       contributors may be used to endorse or promote products derived from this
+       software without specific prior written permission.
+
+    THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"
+    AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+    IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE
+    ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE
+    LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR
+    CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF
+    SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS
+    INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN
+    CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE)
+    ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE
+    POSSIBILITY OF SUCH DAMAGE.
+
+
+================================================================================
+2. Nefarius.ViGEm.Client — .NET client library for ViGEmBus
+================================================================================
+Copyright (c) Nefarius Software Solutions e.U. and contributors
+Homepage: https://github.com/nefarius/ViGEm.NET
+Licence:  MIT Licence
+Bundled:  compiled into the Steerium receiver
+
+    Permission is hereby granted, free of charge, to any person obtaining a copy
+    of this software and associated documentation files (the "Software"), to
+    deal in the Software without restriction, including without limitation the
+    rights to use, copy, modify, merge, publish, distribute, sublicense, and/or
+    sell copies of the Software, and to permit persons to whom the Software is
+    furnished to do so, subject to the following conditions:
+
+    The above copyright notice and this permission notice shall be included in
+    all copies or substantial portions of the Software.
+
+    THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+    IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+    FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+    AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+    LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+    FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS
+    IN THE SOFTWARE.
+
+
+================================================================================
+3. vJoy — Virtual Joystick Driver  (OPTIONAL)
+================================================================================
+Original author: Shaul Eizikovich
+Maintained fork: https://github.com/njz3/vJoy
+Licence:  See the licence supplied by the vJoy installer, installed to the vJoy
+          program folder. vJoy is distributed as freeware with source available;
+          its own licence file is authoritative.
+Bundled:  installed ONLY if you tick the vJoy option during installation;
+          kernel-mode driver
+
+    vJoy is redistributed here unmodified, as the vendor's own installer, so
+    that installation works without an internet connection. Clandex Labs is not
+    the author of vJoy and provides no warranty for it.
+
+    The accompanying AddvJoyFFB.reg and RemvJoyFFB.reg registry scripts are
+    supplied by the vJoy project and are used, unmodified, to register the
+    virtual device as force-feedback capable.
+
+
+================================================================================
+4. Android SDK Platform-Tools (adb)
+================================================================================
+Copyright (c) The Android Open Source Project
+Homepage: https://developer.android.com/tools/releases/platform-tools
+Licence:  Apache Licence, Version 2.0
+Bundled:  adb.exe and its support libraries, used to open the USB tunnel
+
+    Licensed under the Apache Licence, Version 2.0 (the "Licence"); you may not
+    use these files except in compliance with the Licence. You may obtain a copy
+    of the Licence at:
+
+        http://www.apache.org/licenses/LICENSE-2.0
+
+    Unless required by applicable law or agreed to in writing, software
+    distributed under the Licence is distributed on an "AS IS" BASIS, WITHOUT
+    WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the
+    Licence for the specific language governing permissions and limitations
+    under the Licence.
+
+    The full NOTICE file supplied by the Android Open Source Project is
+    installed alongside adb, in the platform-tools folder, and forms part of
+    this attribution.
+
+    Use of the Android SDK is additionally subject to the Android Software
+    Development Kit Licence Agreement between you and Google.
+
+
+================================================================================
+5. .NET Runtime and Libraries
+================================================================================
+Copyright (c) .NET Foundation and Contributors
+Homepage: https://github.com/dotnet/runtime
+Licence:  MIT Licence (full text as reproduced in section 2 above)
+Bundled:  the receiver ships self-contained, so the runtime is included
+
+
+================================================================================
+6. Inno Setup
+================================================================================
+Copyright (c) 1997-2026 Jordan Russell. All rights reserved.
+Portions Copyright (c) 2000-2026 Martijn Laan. All rights reserved.
+Homepage: https://www.innosetup.com
+Licence:  Inno Setup Licence
+
+    Inno Setup is the installer framework used to build Steerium-Setup.exe. Its
+    licence permits the creation and royalty-free distribution of installers,
+    including for commercial software, and requires that this copyright notice
+    be reproduced. The full licence text is available at the homepage above.
+
+
+================================================================================
+7. Segoe UI / Segoe MDL2 Assets  (referenced, not redistributed)
+================================================================================
+Copyright (c) Microsoft Corporation
+
+    The Windows application requests these fonts by name from the operating
+    system. No font file is copied or redistributed by Steerium.
+
+
+================================================================================
+TRADE MARKS
+================================================================================
+Windows, Xbox and Segoe are trade marks of Microsoft Corporation. Android and
+Google Play are trade marks of Google LLC. Galaxy Store is a trade mark of
+Samsung Electronics Co., Ltd. All other trade marks, including the names of any
+games, are the property of their respective owners.
+
+All are used for identification purposes only. Clandex Labs is not affiliated
+with, endorsed by, or sponsored by any of them.
+
+
+================================================================================
+CORRECTIONS
+================================================================================
+If you believe a component is attributed incorrectly, or is missing from this
+file, please contact us at the address in the End User Licence Agreement and we
+will correct it.

@@ -1,0 +1,43 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <RootNamespace>Steerium</RootNamespace>
+    <AssemblyName>Steerium</AssemblyName>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+    <Platforms>x64</Platforms>
+    <PlatformTarget>x64</PlatformTarget>
+    <InvariantGlobalization>true</InvariantGlobalization>
+    <AllowUnsafeBlocks>false</AllowUnsafeBlocks>
+    <AssemblyVersion>1.0.0.0</AssemblyVersion>
+    <FileVersion>1.0.0.0</FileVersion>
+    <Version>1.0.0</Version>
+    <Product>Steerium</Product>
+    <Company>Clandex Labs</Company>
+    <Authors>Clandex Labs</Authors>
+    <Copyright>Copyright (C) 2026 Clandex Labs</Copyright>
+    <AssemblyTitle>Steerium Receiver</AssemblyTitle>
+    <Description>Receives phone orientation over USB and presents it to Windows as a virtual game controller.</Description>
+    <!-- Only takes effect with -p:PublishSingleFile=true; ViGEmClient.dll is native. -->
+    <IncludeNativeLibrariesForSelfExtract>true</IncludeNativeLibrariesForSelfExtract>
+    <ApplicationIcon>..\..\assets\Steerium.ico</ApplicationIcon>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Nefarius.ViGEm.Client" Version="1.21.256" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <AssemblyAttribute Include="System.Runtime.CompilerServices.InternalsVisibleToAttribute">
+      <_Parameter1>Steerium.Tests</_Parameter1>
+    </AssemblyAttribute>
+    <!-- The WPF front end drives Program.Run directly rather than re-implementing it. -->
+    <AssemblyAttribute Include="System.Runtime.CompilerServices.InternalsVisibleToAttribute">
+      <_Parameter1>SteeriumUI</_Parameter1>
+    </AssemblyAttribute>
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="Steerium">
+  <g fill="none" stroke="#2ECC8F" stroke-linecap="round">
+    <path d="M149.889,67.86 A64,64 0 1,1 106.111,67.86" stroke-width="16.593"/>
+    <path d="M108.158,131.499 L71.975,137.879 M147.842,131.499 L184.025,137.879 M128,148.148 L128,184.889" stroke-width="14.222"/>
+  </g>
+  <path d="M107.852,128 a20.148,20.148 0 1,0 40.296,0 a20.148,20.148 0 1,0 -40.296,0 z" fill="#2ECC8F"/>
+  <path d="M128,58.074 L128,69.926" fill="none" stroke="#D9FF3F" stroke-linecap="round" stroke-width="14.222"/>
+</svg>

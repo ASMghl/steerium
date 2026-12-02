@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Steerium</string>
+    <string name="start">Start streaming</string>
+    <string name="stop">Stop</string>
+    <string name="streaming">STREAMING</string>
+    <string name="stopped">STOPPED</string>
+    <string name="splash_tagline">Phone as a racing wheel</string>
+    <string name="edit_layout_title">Edit layout</string>
+    <string name="edit_layout_hint">Move and resize the on-screen controls</string>
+    <string name="edit_layout_button">Edit</string>
+    <string name="edit_hint">Drag a control to move it. Drag its corner dot to resize.</string>
+    <string name="edit_selected">%1$s — drag to move, corner dot to resize</string>
+    <string name="edit_reset">Reset</string>
+    <string name="edit_done">Done</string>
+    <string name="autostop_title">Stop when the PC closes</string>
+    <string name="autostop_hint">Release the phone a few seconds after the PC app disconnects</string>
+    <string name="theme_title">Theme</string>
+    <string name="theme_dark">Dark</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_system">System</string>
+    <string name="detail_idle">Ready — press Start streaming to connect</string>
+    <string name="detail_connected">Connected to PC</string>
+    <string name="detail_waiting">Waiting for the PC to connect — this phone is %1$s</string>
+    <string name="notification_text">Streaming orientation on port %1$d</string>
+    <string name="hint">Hold the phone in both hands like a small wheel and turn it in the plane of the screen. Touch the left strip and slide up to brake, the right strip to accelerate — touching reads zero wherever you land, and how far you slide sets how hard. Lift off to release. Tap RECENTER while holding the phone straight ahead to set the centre point.</string>
+    <string name="brake">BRAKE</string>
+    <string name="throttle">THROTTLE</string>
+    <string name="gear_up">GEAR ▲</string>
+    <string name="gear_down">GEAR ▼</string>
+    <string name="recenter">RECENTRE</string>
+    <string name="horn">HORN</string>
+    <string name="settings">Settings</string>
+    <string name="settings_title">SETTINGS</string>
+    <string name="range_hint">Lock-to-lock, like a real wheel is quoted. 900° is 2.5 turns (450° each way); 1080° is 3 turns. Match the game\'s own wheel setting and the two turn through the same angle.</string>
+    <string name="wifi_title">Allow Wi-Fi connections</string>
+    <string name="wifi_hint">Off keeps the phone reachable over USB only. Turn on to drive over Wi-Fi - anyone on the same network can then connect. Restart streaming to apply.</string>
+    <string name="detail_waiting_usb">Waiting for the PC to connect over USB</string>
+    <string name="haptics_title">Button haptics</string>
+    <string name="haptics_hint">Short tick when you press a control</string>
+    <string name="close">Close</string>
+    <string name="range_label">Steering range: %1$d° lock-to-lock (±%2$d°)</string>
+</resources>

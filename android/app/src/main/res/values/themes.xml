@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+        Dark, no action bar, no status bar. The default light theme put a white
+        title strip across the top that stole height from the control deck and
+        broke the instrument-panel look.
+    -->
+    <style name="AppTheme" parent="@android:style/Theme.DeviceDefault.NoActionBar.Fullscreen">
+        <item name="android:windowBackground">#FF0E1013</item>
+        <item name="android:windowContentOverlay">@null</item>
+    </style>
+</resources>

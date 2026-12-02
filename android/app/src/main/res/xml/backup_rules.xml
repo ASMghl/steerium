@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Pre-Android-12 counterpart to data_extraction_rules.xml. Android 11 and
+    below read this one; 12 and above read the other. Both must say the same
+    thing, or the app's backup behaviour would silently differ by OS version.
+
+    See data_extraction_rules.xml for why everything is excluded.
+-->
+<full-backup-content>
+    <exclude domain="root" />
+    <exclude domain="file" />
+    <exclude domain="database" />
+    <exclude domain="sharedpref" />
+    <exclude domain="external" />
+</full-backup-content>

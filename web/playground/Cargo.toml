@@ -1,0 +1,19 @@
+[package]
+name = "steerium_core"
+version = "0.1.0"
+edition = "2021"
+description = "Steerium's steering and pedal response curves, compiled to WebAssembly for the web playground."
+license-file = "../../LICENSE"
+publish = false
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+
+[profile.release]
+opt-level = "z"
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true

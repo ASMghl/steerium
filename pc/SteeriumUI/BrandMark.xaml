@@ -1,0 +1,31 @@
+<UserControl x:Class="SteeriumUI.BrandMark"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             Focusable="False" IsHitTestVisible="False">
+
+    <!--
+        The Steerium mark on a 24-unit grid. Geometry is generated from
+        installer/Brand.ps1 (the same numbers as the .ico, the SVGs and the Android
+        drawables) - re-run installer/Generate-Brand.ps1 and copy the paths from
+        android/.../ic_wordmark.xml if the mark ever changes, rather than redrawing it.
+
+        Rim and spokes follow the control's MarkBrush; the centre marker is the
+        "volt" accent. Both default to theme resources so it recolours with the theme.
+    -->
+    <Viewbox Stretch="Uniform">
+        <Canvas Width="24" Height="24">
+            <Path x:Name="Rim" Data="M15.181,3.261 A9.3,9.3 0 1,1 8.819,3.261"
+                  Stroke="{DynamicResource Accent}" StrokeThickness="2.7"
+                  StrokeStartLineCap="Round" StrokeEndLineCap="Round" />
+            <Path x:Name="Spokes"
+                  Data="M9.117,12.508 L3.859,13.435 M14.883,12.508 L20.141,13.435 M12,14.928 L12,20.267"
+                  Stroke="{DynamicResource Accent}" StrokeThickness="2.315"
+                  StrokeStartLineCap="Round" StrokeEndLineCap="Round" />
+            <Path x:Name="Hub" Data="M9.072,12 a2.928,2.928 0 1,0 5.856,0 a2.928,2.928 0 1,0 -5.856,0 z"
+                  Fill="{DynamicResource Accent}" />
+            <Path x:Name="Marker" Data="M12,1.839 L12,3.561"
+                  Stroke="{DynamicResource Volt}" StrokeThickness="2.315"
+                  StrokeStartLineCap="Round" StrokeEndLineCap="Round" />
+        </Canvas>
+    </Viewbox>
+</UserControl>
