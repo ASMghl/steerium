@@ -35,6 +35,11 @@ jobs:
           distribution: temurin
           java-version: 17
       - uses: android-actions/setup-android@v3
+        with:
+          # The action's default package list names a legacy 'tools' package that the
+          # current sdkmanager no longer has, which fails the step. Gradle fetches what
+          # it needs (the licences are accepted by this action).
+          packages: ''
       - uses: gradle/actions/setup-gradle@v4
       - name: Make the wrapper executable (the repo is authored on Windows)
         run: chmod +x ./gradlew
